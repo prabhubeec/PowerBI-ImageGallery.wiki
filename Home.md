@@ -13,3 +13,4 @@ Welcome to the PowerBI-Image Gallery wiki!
 *   Filter the data with image selection 
 *   It also supports image64 with length less than 1024 size
 *   Images with the Image title available as optional
+*   Image sliding animation
